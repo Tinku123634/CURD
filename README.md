@@ -331,7 +331,9 @@ urlpatterns = [
 
 ## OUTPUT
 
-![alt text](<../Screenshot 2026-12-07 125748.png>)
+
+![alt text](<Screenshot 2026-12-07 125748.png>)
+
 
 ## RESULT
 
